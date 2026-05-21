@@ -1,0 +1,15 @@
+# Versoes que funcionam juntas neste projeto (Windows + GPU AMD via DirectML).
+# IMPORTANTE: protobuf==3.20.3 e obrigatorio.
+#   - TF 2.10 pede protobuf <3.20 (mas funciona com 3.20.3 na pratica)
+#   - mediapipe 0.10.9 precisa do modulo 'builder' (so existe em protobuf >=3.20.0)
+# Sem esse pin o mediapipe quebra com "cannot import name 'builder'".
+
+tensorflow-cpu==2.10.0
+tensorflow-directml-plugin==0.4.0.dev230202
+mediapipe==0.10.9
+opencv-python==4.9.0.80
+numpy==1.26.4
+scikit-learn==1.7.2
+scipy==1.15.3
+matplotlib==3.10.9
+protobuf==3.20.3
